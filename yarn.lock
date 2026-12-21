@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-amqplib@^2.4.2:
-  version "2.4.2"
-  resolved "https://registry.yarnpkg.com/amqplib/-/amqplib-2.4.2.tgz#02953095e7d28750ecf6fd2e8cef88ac5d329b74"
-  integrity sha512-FjhULAQ7jwjs8bi1eAwSyUfiY0tbyi8vsh4iRiHblxj2+QETfJcVobTQ1u919ARPq0TAxSR06m2gO0yp/ccgdw==
+amqplib@^2.4.4:
+  version "2.4.4"
+  resolved "https://registry.yarnpkg.com/amqplib/-/amqplib-2.4.4.tgz#e02484f1979395f19d771ca035215fbc71047ea9"
+  integrity sha512-IY11nvnVG1rGFqWt6Wb6HST5DjEF0lkstjqonhyfVFn4ASsQwcAqPUdgP0lpCxHRYU8w+BaVz8ZCqkxrhrnI4Q==
 
 uuid@^14.0.3:
   version "14.0.3"
